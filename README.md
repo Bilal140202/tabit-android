@@ -31,3 +31,7 @@ Requirements: JDK 17, Android SDK 35. No signing config needed for debug builds.
 - No reminders or notifications yet. The manifest deliberately leaves out `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM` and `RECEIVE_BOOT_COMPLETED` until that feature exists.
 - No sync, no account, no cloud backup. Data is local; `allowBackup` is on, so Android's own backup may carry it.
 - No Play Store release here - this is source only.
+
+---
+
+Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
